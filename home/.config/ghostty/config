@@ -11,3 +11,8 @@ quick-terminal-animation-duration = 0
 mouse-hide-while-typing = true
 
 shell-integration-features = ssh-env,ssh-terminfo
+
+# Disable font ligatures.
+font-feature = -calt
+font-feature = -liga
+font-feature = -dlig
