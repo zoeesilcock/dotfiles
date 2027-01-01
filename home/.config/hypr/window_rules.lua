@@ -95,7 +95,7 @@ hl.window_rule({
 
 hl.window_rule({
   name = "floating-flint",
-  match = { class = "^(hello_pixels|evolver|diamonds|cube|template|wildcar)$" },
+  match = { class = "^(hello_pixels|evolver|diamonds|cube|template|wildcar|tradcoder)$" },
   float = true,
   move = "monitor_w-window_w 0",
 })
