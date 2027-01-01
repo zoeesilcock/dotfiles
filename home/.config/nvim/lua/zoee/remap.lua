@@ -52,6 +52,10 @@ vim.keymap.set("v", "<leader>d", "\"_d")
 vim.keymap.set("n", "<leader>sa", [[:%s/\<<C-r><C-w>\>//gI<Left><Left><Left>]])
 vim.keymap.set("n", "<leader>sc", [[:,$s/\<<C-r><C-w>\>//gc<Left><Left><Left>]])
 
+-- Substitute selected text (all, confirm)
+vim.keymap.set("v", "<leader>sa", [["sy:%s/\V<C-r>=escape(@s, '\/')<CR>//gI<Left><Left><Left>]])
+vim.keymap.set("v", "<leader>sc", [["sy:,$s/\V<C-r>=escape(@s, '\/')<CR>//gc<Left><Left><Left>]])
+
 -- Clear search highlight
 vim.keymap.set("n", "<leader>n", ":noh<CR>")
 
